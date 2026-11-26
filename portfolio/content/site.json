@@ -1,6 +1,6 @@
 {
   "name": "Ridwan Ahmed",
-  "updated": "2026-10-24",
+  "updated": "2026-11-26",
   "defaultLanguage": "en",
   "languages": [
     {
@@ -141,6 +141,14 @@
         "en": "Design and robotics",
         "fr": "Conception et robotique",
         "bn": "Design and robotics"
+      }
+    },
+    {
+      "id": "nonlinear-mechanics",
+      "label": {
+        "en": "Nonlinear mechanics",
+        "fr": "Mécanique non linéaire",
+        "bn": "অরৈখিক বলবিদ্যা"
       }
     }
   ],

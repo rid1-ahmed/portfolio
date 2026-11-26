@@ -12,12 +12,12 @@
       "fr": "Canada (à distance)",
       "bn": "কানাডা (দূরবর্তী)"
     },
-    "start": "2025",
-    "end": null,
+    "start": "2025-02",
+    "end": "2026-11",
     "dateLabel": {
-      "en": "2025",
-      "fr": "2025",
-      "bn": "2025"
+      "en": "February 2025 – November 2026",
+      "fr": "février 2025 – novembre 2026",
+      "bn": "ফেব্রুয়ারি ২০২৫ – নভেম্বর ২০২৬"
     },
     "kind": "operations",
     "points": {
